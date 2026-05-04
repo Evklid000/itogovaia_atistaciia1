@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37216.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "itog_atis", "itog_atis\itog_atis.csproj", "{81904DE9-8437-490A-8EAB-5BAB7A5DC2F0}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{81904DE9-8437-490A-8EAB-5BAB7A5DC2F0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{81904DE9-8437-490A-8EAB-5BAB7A5DC2F0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{81904DE9-8437-490A-8EAB-5BAB7A5DC2F0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{81904DE9-8437-490A-8EAB-5BAB7A5DC2F0}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0458BF16-31AE-4890-A9F7-CF8F9347933E}
+	EndGlobalSection
+EndGlobal
